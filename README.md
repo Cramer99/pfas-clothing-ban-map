@@ -2,7 +2,7 @@
 
 A map of US state bans on PFAS in clothing, as of December 2026.
 
-![Map of US states by when their PFAS clothing ban takes effect](pfas_clothing_ban_map.png)
+![Map of US states by when their PFAS clothing ban takes effect](pfas_clothing_ban_map.png.png)
 
 ## Why I made this
 
